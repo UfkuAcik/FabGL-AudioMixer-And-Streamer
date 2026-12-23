@@ -430,3 +430,12 @@ Here are the screenshots of the Sound Center running on the ESP32 and the Sound 
 📜 **License:** GNU General Public License v3.0 (GPL-3.0). This project statically links to the FabGL library, thus inheriting its GPLv3 license terms. Feel free to fork, modify, and use it in accordance with the GPL-3.0 guidelines.
 
 🤖 *This project was coded and documented with an emphasis on code architecture and optimization by the advanced Antigravity AI agent developed by the Google DeepMind team.*
+
+---
+
+## Support / Donate
+
+Enjoying this project? Instead of buying me a coffee, please consider supporting LÖSEV (Foundation for Children with Leukemia) with a donation.
+
+- [Donate to LÖSEV (English)](https://www.losev.org.tr/v6/en)
+- [Donate to LÖSEV (Direct Page — TR)](https://www.losev.org.tr/bagis)
